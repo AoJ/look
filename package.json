@@ -29,9 +29,9 @@
 	"dependencies": {
 		"nodetime": "0.4.6",
 		"clusterhub": "0.2.1",
-		"connect": "2.4.4",
+		"connect": "3.0.0",
 		"connect-route": "0.1.2",
-		"socket.io": "0.9.10"
+		"socket.io": "2.5.0"
 	},
 	"engines": {
 		"node": ">= 0.8.0"
